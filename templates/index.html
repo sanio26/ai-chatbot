@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AI Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #111827; color: white; }
+        #chat-window { height: calc(100vh - 120px); }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div class="max-w-3xl w-full h-screen flex flex-col">
+        
+        <!-- Header -->
+        <div class="bg-gray-800 p-4 text-center font-bold text-xl border-b border-gray-700">
+            My AI Chatbot (Grok)
+        </div>
+
+        <!-- Chat Window -->
+        <div id="chat-window" class="flex-1 overflow-y-auto p-6 space-y-6 bg-gray-900"></div>
+
+        <!-- Input Area -->
+        <div class="p-4 border-t border-gray-700 bg-gray-800">
+            <div class="flex gap-3">
+                <button id="voice-btn" class="bg-blue-600 hover:bg-blue-700 px-5 py-3 rounded-xl text-2xl">🎤</button>
+                
+                <button id="attach-btn" class="bg-gray-700 hover:bg-gray-600 px-5 py-3 rounded-xl text-2xl">📎</button>
+                
+                <input type="file" id="image-upload" accept="image/*" class="hidden">
+                
+                <input id="message-input" 
+                       type="text" 
+                       class="flex-1 bg-gray-700 rounded-xl px-5 py-3 focus:outline-none"
+                       placeholder="Type your message...">
+
+                <button id="send-btn" class="bg-green-600 hover:bg-green-700 px-8 py-3 rounded-xl font-medium">
+                    Send
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
